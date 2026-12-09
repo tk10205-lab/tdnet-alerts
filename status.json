@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "date": "2026-12-08",
-  "run_at": "2026-12-08T10:04:36Z",
+  "date": "2026-12-09",
+  "run_at": "2026-12-09T10:02:57Z",
   "event": "workflow_dispatch",
-  "run_url": "https://github.com/tk10205-lab/tdnet-archive/actions/runs/48035510505",
+  "run_url": "https://github.com/tk10205-lab/tdnet-archive/actions/runs/48276628856",
   "overall": "ok",
   "problems": [],
   "steps": {
@@ -14,11 +14,11 @@
     "send_alert": "success",
     "send_earnings": "success"
   },
-  "disclosures": 174,
+  "disclosures": 128,
   "master_ok": true,
   "alert": {
     "status": "sent",
-    "items": 111
+    "items": 97
   },
   "earnings": {
     "status": "skipped_no_signal",
